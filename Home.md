@@ -7,5 +7,6 @@ Part of a personal year-long coding challenge.
 ### 1
 * Starting with the course, "Automate the Boring Stuff with Python"
 * Downloaded and installed Python 3.7.2 on local machine
+* Downloaded and installed Git 2.20.1 on local machine
 
 ### 2
