@@ -10,3 +10,8 @@ Part of a personal year-long coding challenge.
 * Downloaded and installed Git 2.20.1 on local machine
 
 ### 2
+* null
+
+### 3
+* Lesson 2 and 3
+* Wrote a simple program, "hello.py"
